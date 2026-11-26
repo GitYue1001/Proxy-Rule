@@ -2434,6 +2434,7 @@ clearwisdom.net
 .clipfish.de
 ||app.cloudcone.com
 ||cloudflare-ipfs.com
+.cloudflare.com
 ||club1069.com
 ||clubhouseapi.com
 ||cmegroup.com
